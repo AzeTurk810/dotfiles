@@ -110,3 +110,10 @@ These are personal dotfiles. Some paths, monitor settings, and hardware-specific
 ## License
 
 MIT License
+
+
+## Some themes
+
+![Crimson Theme](https://raw.githubusercontent.com/AzeTurk810/dotfiles/master/ScreenShotsdot/Crimson_Theme.png)
+
+![Everforest Dark Theme](https://raw.githubusercontent.com/AzeTurk810/dotfiles/master/ScreenShotsdot/Everforest-dark%20theme.png)
